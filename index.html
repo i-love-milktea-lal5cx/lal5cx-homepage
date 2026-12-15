@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf6ff">
+  <meta name="description" content="lal5cx HOME. A little space on the internet.">
+  <title>lal5cx HOME | A little space on the internet.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="lal5cx HOME">lal5cx<span>.</span></a>
+    <nav class="desktop-nav" aria-label="メインナビゲーション">
+      <a href="#about">ABOUT</a><a href="#interests">INTERESTS</a><a href="#now">NOW</a><a href="#links">LINKS</a>
+    </nav>
+    <a class="header-cta" href="#links">CONNECT <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal"><span class="status-dot"></span> PERSONAL SPACE / EST. 2026</p>
+        <h1 class="hero-title reveal">A little space<br>on the <span>internet.</span></h1>
+        <p class="hero-copy reveal">思いついたこと、つくったもの、好きなもの。<br>ここは <strong>lal5cx</strong> の小さなホームです。</p>
+        <a class="round-link reveal" href="#about"><span>SCROLL TO EXPLORE</span><b>↓</b></a>
+      </div>
+      <div class="hero-side-note" aria-hidden="true">GLACIER BLUE<br>EDITION — 001</div>
+      <div class="hero-bottom"><span>JAPAN / ONLINE</span><span>35° N · 140° E</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-label reveal"><span>01</span> / ABOUT</div>
+      <div class="intro-layout">
+        <div class="intro-heading reveal"><p class="eyebrow">NICE TO MEET YOU.</p><h2>Welcome to<br><em>my corner.</em></h2></div>
+        <div class="intro-text reveal">
+          <p class="large-copy">インターネットの片隅に、自分の好きなものを集める場所を。</p>
+          <p>lal5cx HOME は、日々の興味や制作物、気になったことをゆるやかにまとめる個人サイトです。完成されたショーケースというより、少しずつ育っていくデジタルな居場所を目指しています。</p>
+          <div class="signature">— lal5cx</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interests section" id="interests">
+      <div class="section-label reveal"><span>02</span> / INTERESTS</div>
+      <div class="section-heading reveal"><h2>Things I’m<br><em>into.</em></h2><p>今、興味があること。</p></div>
+      <div class="interest-grid">
+        <article class="interest-card card-blue reveal"><div class="card-index">01 / CREATE</div><div class="card-symbol">✳</div><h3>CREATIVE</h3><p>映像、音楽、イラスト。アイデアを形にすること。</p><span class="card-arrow">↗</span></article>
+        <article class="interest-card card-white reveal"><div class="card-index">02 / TECH</div><div class="card-symbol">⌘</div><h3>GADGETS</h3><p>Apple製品やデジタル機器、使い心地の探究。</p><span class="card-arrow">↗</span></article>
+        <article class="interest-card card-dark reveal"><div class="card-index">03 / EXPLORE</div><div class="card-symbol">◌</div><h3>WEB & DESIGN</h3><p>デザイン、Web制作、ちょっとした実験。</p><span class="card-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="now section" id="now">
+      <div class="section-label reveal"><span>03</span> / CURRENTLY</div>
+      <div class="now-panel reveal">
+        <div><p class="eyebrow">A SNAPSHOT OF RIGHT NOW</p><h2>Currently<br><em>exploring.</em></h2></div>
+        <div class="now-details">
+          <div class="now-row"><span>FOCUS</span><strong>Web design & development</strong></div>
+          <div class="now-row"><span>TOOLS</span><strong>Mac · HTML · CSS · JavaScript</strong></div>
+          <div class="now-row"><span>MOOD</span><strong>Building something new.</strong></div>
+          <p class="now-note">この欄は、気分や興味に合わせていつでも更新できます。</p>
+        </div>
+        <div class="panel-decoration">L / 5 / C / X</div>
+      </div>
+    </section>
+
+    <section class="links section" id="links">
+      <div class="section-label reveal"><span>04</span> / FIND ME</div>
+      <div class="links-layout">
+        <h2 class="reveal">Stay<br><em>connected.</em></h2>
+        <div class="links-content reveal">
+          <p>インターネット上の活動場所。</p>
+          <a class="link-row" href="#" aria-label="SNSリンクを設定してください"><span>01</span><strong>SOCIAL</strong><span class="link-placeholder">ADD YOUR LINK</span><b>↗</b></a>
+          <a class="link-row" href="mailto:hello@example.com"><span>02</span><strong>CONTACT</strong><span class="link-placeholder">EMAIL</span><b>↗</b></a>
+          <p class="small-note">※ 公開前にリンク先・連絡先を自分のものに変更してください。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-logo" href="#home">lal5cx<span>.</span></a>
+    <p>A LITTLE SPACE ON THE INTERNET.</p>
+    <div><span>© 2026 lal5cx</span><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#about">ABOUT <span>01</span></a><a href="#interests">INTERESTS <span>02</span></a><a href="#now">NOW <span>03</span></a><a href="#links">LINKS <span>04</span></a>
+  </div>
+</body>
+</html>
